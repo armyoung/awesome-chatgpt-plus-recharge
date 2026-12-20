@@ -135,6 +135,7 @@
 | OpenAI Platform | API Key 管理 | [platform.openai.com](https://platform.openai.com) |
 | PlusGO | CDKey 代充平台 | [plusgo.pro](https://plusgo.pro/) |
 | Stripe Radar | 了解风控机制 | [stripe.com/radar](https://stripe.com/radar) |
+| ReMynd | 为你的 Mac 和 AI Agent 打造的本地照相记忆桌面应用。 | [remyndai.com](https://remyndai.com) |
 
 ---
 
